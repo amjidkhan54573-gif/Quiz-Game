@@ -1,62 +1,83 @@
-# Quiz-Game
+# 🎮 Python Quiz Game
 
+> **An interactive command-line quiz game built with Python.**
 
+[![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 
-print("Welcome to The Quiz Game 🎮")
+## 🚀 Overview
 
-score = 0
+A simple interactive quiz that asks multiple-choice questions, validates user input, tracks the score, and displays the final result.
 
-print ("\nQ1: What is the capital of Pakistan?")
-print("a) Karachi")
-print("b) islamabad")
-print("c) Peshawar")
+This project was built to practice Python control flow, user input, validation, and state management.
 
-answer = input("Your Answer = ")
+## ✨ Features
 
-if answer not in ["a", "b", "c"]:
-    print("❌ Invalid input! Only a, b, c allowed")
-elif answer == "b":
-    print("Correct ✅")
-    score += 1
-else:
-    print("Wrong ❌")
+- 🎯 Multiple-choice questions
+- ✅ Answer validation
+- 📊 Score tracking
+- 🧮 Final score calculation
+- ❌ Invalid input handling
+- 🎮 Interactive terminal experience
 
+## 🧰 Technologies
 
-print("\nQ2: 2 + 2 = ?")
-print("a) 3")
-print("b) 5")
-print("c) 4")
+- Python
+- Variables
+- Conditional statements
+- User input
+- Lists
+- Control flow
 
-answer = input("Your Answer = ")
+## ▶️ Run the Project
 
-if answer not in ["a", "b", "c"]:
-    print("❌ Invalid input! Only a, b, c allowed")
-elif answer == "c":
-    print("Correct ✅")
-    score += 1
-else:
-    print("Wrong ❌")
+```bash
+python main.py
+```
 
-print("\nQ3: Python is a ___?")
-print("a) Language")
-print("b) Snake")
-print("c) Car")
+## ⚙️ Game Flow
 
-answer = input("Your Answer = ")
+```text
+Start Game
+    ↓
+Show Question
+    ↓
+Get Answer
+    ↓
+Validate Input
+    ↓
+Update Score
+    ↓
+Next Question
+    ↓
+Show Final Score
+```
 
-if answer not in ["a", "b", "c"]:
-    print("❌ Invalid input! Only a, b, c allowed")
-elif answer == "a":
-    print("Correct ✅")
-    score += 1
-else:
-    print("Wrong ❌")
+## 🧠 What I Practiced
 
-print("\nYour Final score is", score)
+- Working with user input
+- Input validation
+- Conditional logic
+- Managing application state with variables
+- Using lists for valid choices
+- Building an interactive CLI program
 
+## 🔧 Possible Improvements
 
+- Move questions into a data structure
+- Add randomized questions
+- Add difficulty levels
+- Add more questions
+- Add a timer
+- Store high scores
+- Build a graphical version
 
+## 👨‍💻 About Me
 
-   
+I'm **Amjid Khan**, a Python developer focused on **web scraping, Selenium automation, and practical Python development**.
 
+- 💼 [LinkedIn](https://linkedin.com/in/amjid-khan-69231a397/)
+- 📧 `contact.amjid.freelancer@gmail.com`
 
+---
+
+⭐ **If you find this project useful, consider giving it a star!**
