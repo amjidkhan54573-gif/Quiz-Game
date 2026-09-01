@@ -1,79 +1,61 @@
 # 🎮 Python Quiz Game
 
+![Project Cover](assets/project-cover.svg)
+
 > **An interactive command-line quiz game built with Python.**
 
 [![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 
 ## 🚀 Overview
 
-A simple interactive quiz that asks multiple-choice questions, validates user input, tracks the score, and displays the final result.
-
-This project was built to practice Python control flow, user input, validation, and state management.
+A terminal quiz that presents multiple-choice questions, validates answers, tracks the score, and displays the final result.
 
 ## ✨ Features
 
 - 🎯 Multiple-choice questions
 - ✅ Answer validation
 - 📊 Score tracking
-- 🧮 Final score calculation
+- 🧮 Final score
 - ❌ Invalid input handling
-- 🎮 Interactive terminal experience
+- 🎮 Interactive CLI
 
-## 🧰 Technologies
+## ⚙️ Workflow
 
-- Python
-- Variables
-- Conditional statements
-- User input
-- Lists
-- Control flow
+```text
+Start → Question → Answer → Validate → Score → Next → Result
+```
 
-## ▶️ Run the Project
+## ▶️ Run
 
 ```bash
 python main.py
 ```
 
-## ⚙️ Game Flow
+## 🧰 Tech Stack
 
-```text
-Start Game
-    ↓
-Show Question
-    ↓
-Get Answer
-    ↓
-Validate Input
-    ↓
-Update Score
-    ↓
-Next Question
-    ↓
-Show Final Score
-```
+**Python · Control Flow · Lists · User Input · Validation**
 
-## 🧠 What I Practiced
+## 🧠 Skills Demonstrated
 
-- Working with user input
+- User input handling
 - Input validation
 - Conditional logic
-- Managing application state with variables
-- Using lists for valid choices
-- Building an interactive CLI program
+- State management
+- Lists and control flow
+- CLI application design
 
-## 🔧 Possible Improvements
+## 🔧 Future Improvements
 
-- Move questions into a data structure
-- Add randomized questions
-- Add difficulty levels
-- Add more questions
-- Add a timer
-- Store high scores
-- Build a graphical version
+- Randomized questions
+- Difficulty levels
+- Timer
+- High scores
+- Larger question bank
+- GUI version
 
-## 👨‍💻 About Me
+## 👨‍💻 About
 
-I'm **Amjid Khan**, a Python developer focused on **web scraping, Selenium automation, and practical Python development**.
+**Amjid Khan** — Python developer focused on **web scraping, Selenium automation, and practical Python development**.
 
 - 💼 [LinkedIn](https://linkedin.com/in/amjid-khan-69231a397/)
 - 📧 `contact.amjid.freelancer@gmail.com`
